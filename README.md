@@ -4,25 +4,25 @@
 
 ![demo](assets/demo.gif)
 
-**[Napulitano](#napulitano) · [Italiano](#italiano)**
+**[English](#english) · [Italiano](#italiano)**
 
 ---
 
-## Napulitano
+## English
 
-'E *spinner verbs* 'e [Claude Code](https://claude.com/claude-code) songo 'e parole ca girano mentre Claude fatica (*Pondering…*, *Noodling…*). Ccà 'e truvate tutte quante voltate 'n napulitano: cchiù 'e 120 verbe e modi 'e dì, pigliate pure d' 'o *Cunto de li cunti* 'e Giambattista Basile.
+Claude Code's *spinner verbs* are the words that cycle while Claude is working (*Pondering…*, *Noodling…*). This repo turns them into **Neapolitan**: over 120 verbs and expressions, some taken from Giambattista Basile's 17th-century *Lo cunto de li cunti*.
 
 ```
-✻ Arravuglianno…
-✻ Contrapuntianno…
-✻ San Gennaro, pensace tu…
+✻ Arravuglianno…            (tangling up)
+✻ Contrapuntianno…          (arguing back at everything)
+✻ San Gennaro, pensace tu…  (Saint Januarius, you handle it)
 ```
 
-### Comme s'installa
+### Install
 
-Ce vò Claude Code **v2.1.23** o cchiù nuovo.
+Requires Claude Code **v2.1.23** or later.
 
-Cupiate 'a chiave `spinnerVerbs` 'a [`verbs.json`](verbs.json) dint' 'o file `~/.claude/settings.json`:
+Copy the `spinnerVerbs` key from [`verbs.json`](verbs.json) into `~/.claude/settings.json`:
 
 ```json
 {
@@ -33,22 +33,22 @@ Cupiate 'a chiave `spinnerVerbs` 'a [`verbs.json`](verbs.json) dint' 'o file `~/
 }
 ```
 
-- `"mode": "replace"`: sulo verbe napulitane.
-- `"mode": "append"`: 'e mettite 'ncopp' a chilli 'nglise.
+- `"mode": "replace"`: Neapolitan verbs only.
+- `"mode": "append"`: adds them to the English defaults.
 
-### Comme se dà na mano
+### Contributing
 
-'E PR so' sempe bbene accette, specialmente 'a chi 'o napulitano 'o parla meglio 'e nuje. Pe' ogne verbo nuovo:
+PRs are welcome, especially from people who speak Neapolitan better than we do. For each new verb:
 
-1. scrivite 'o gerundio (`-anno` / `-enno`) senza 'e tre puntine, ca 'e mette Claude Code;
-2. iate appriesso a l'ortografia tradizionale: l'apostrofo pe' l'aferesi (`'Nciucianno`, `'o ccafè`) e l'accento addò serve (`ammuìna`);
-3. si 'a parola è rara, dicite dint' 'a PR che vò dicere e addò l'avite truvata (vedite [FONTI.md](FONTI.md)).
+1. use the gerund (`-anno` / `-enno`) without the trailing dots, because Claude Code adds them;
+2. follow traditional spelling: an apostrophe for dropped letters (`'Nciucianno`, `'o ccafè`) and accents where needed (`ammuìna`);
+3. if the word is rare, explain in the PR what it means and where you found it (see [FONTI.md](FONTI.md)).
 
 ---
 
 ## Italiano
 
-Gli *spinner verbs* di [Claude Code](https://claude.com/claude-code) sono le parole che girano mentre Claude lavora (*Pondering…*, *Noodling…*). Qui li trovi tradotti e reinventati in napoletano: più di 120 verbi ed espressioni, presi anche dal *Cunto de li cunti* di Giambattista Basile.
+Gli *spinner verbs* di Claude Code sono le parole che girano mentre Claude lavora (*Pondering…*, *Noodling…*). Qui li trovi tradotti e reinventati in **napoletano**: più di 120 verbi ed espressioni, presi anche dal *Cunto de li cunti* di Giambattista Basile.
 
 ### Installazione
 
@@ -67,10 +67,10 @@ Le PR sono benvenute, specialmente da chi il napoletano lo parla meglio di noi. 
 2. segui l'ortografia tradizionale: apostrofo per l'aferesi (`'Nciucianno`, `'o ccafè`) e accento dove serve (`ammuìna`);
 3. se è una parola rara, spiega nella PR che significa e dove l'hai trovata (vedi [FONTI.md](FONTI.md)).
 
-La GIF si rigenera con `python3 scripts/make_gif.py assets/demo.gif` (serve Pillow, macOS per il font Menlo).
-
 ---
 
-## Licenza / Licenza
+The demo GIF is generated with / La GIF si rigenera con: `python3 scripts/make_gif.py assets/demo.gif` (Pillow + macOS Menlo font).
+
+## License / Licenza
 
 MIT
