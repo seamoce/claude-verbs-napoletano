@@ -39,7 +39,7 @@ Copy the `spinnerVerbs` key from [`verbs.json`](verbs.json) into `~/.claude/sett
 ### Install in Pi
 
 ```sh
-pi install git:github.com/sim186/claude-verbs-napoletano
+pi install git:github.com/seamoce/claude-verbs-napoletano
 ```
 
 Restart Pi after installing. The extension picks a phrase from [`verbs.json`](verbs.json) at the start of each agent run in the interactive terminal. Only the text changes; Pi keeps its own spinner.
@@ -72,7 +72,7 @@ Copia la chiave `spinnerVerbs` da [`verbs.json`](verbs.json) dentro `~/.claude/s
 ### Installazione in Pi
 
 ```sh
-pi install git:github.com/sim186/claude-verbs-napoletano
+pi install git:github.com/seamoce/claude-verbs-napoletano
 ```
 
 Riavvia Pi dopo l’installazione. All’inizio di ogni esecuzione dell’agente nel terminale interattivo, l’estensione pesca una frase da [`verbs.json`](verbs.json). Cambia solo il testo: lo spinner resta quello di Pi.
