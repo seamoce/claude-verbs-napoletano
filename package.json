@@ -1,6 +1,6 @@
 {
   "name": "pi-verbs-napoletano",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Neapolitan spinner messages for Pi",
   "author": "Simone Celestino",
   "license": "MIT",
@@ -8,9 +8,16 @@
     "type": "git",
     "url": "git+https://github.com/seamoce/claude-verbs-napoletano.git"
   },
-  "keywords": ["pi-package"],
-  "files": ["extensions/napoletano.ts", "verbs.json"],
+  "keywords": [
+    "pi-package"
+  ],
+  "files": [
+    "extensions/napoletano.ts",
+    "verbs.json"
+  ],
   "pi": {
-    "extensions": ["./extensions/napoletano.ts"]
+    "extensions": [
+      "./extensions/napoletano.ts"
+    ]
   }
 }
