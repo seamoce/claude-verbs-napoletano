@@ -39,6 +39,8 @@ Copy the `spinnerVerbs` key from [`verbs.json`](verbs.json) into `~/.claude/sett
 ### Install in Pi
 
 ```sh
+pi install npm:pi-verbs-napoletano
+# or straight from this repo
 pi install git:github.com/seamoce/claude-verbs-napoletano
 ```
 
@@ -72,6 +74,8 @@ Copia la chiave `spinnerVerbs` da [`verbs.json`](verbs.json) dentro `~/.claude/s
 ### Installazione in Pi
 
 ```sh
+pi install npm:pi-verbs-napoletano
+# oppure direttamente da questo repo
 pi install git:github.com/seamoce/claude-verbs-napoletano
 ```
 
